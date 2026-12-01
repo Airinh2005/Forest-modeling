@@ -5,7 +5,7 @@ Développement d’un interface pour l’évaluation économique des parcelles f
 Vous souhaitez créer un site web qui aide les propriétaires forestiers à évaluer l’efficacité économique de l’utilisation de leurs parcelles. Voici comment l’interface peut être structurée pour répondre à vos object
 ________________________________________
 Objectifs principaux
-1.	Collecte d’informations
+1.	Collecte d’informations:\
 	Formulaire simple pour saisir les données de la parcelle (surface, type de végétation, âge des arbres, etc.).
 	Possibilité d’importer des fichiers (par exemple, un plan cadastral).
 2.	Caractérisation de la parcelle
