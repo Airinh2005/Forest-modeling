@@ -1,6 +1,7 @@
 # Forest-modeling
 Increase the profitability of your forest assets! Our platform analyzes data, predicts economic profitability, and proposes optimal forest management scenarios.
-Développement d’un interface pour l’évaluation économique des parcelles forestières
+Développement d’un interface pour l’évaluation économique des parcelles forestières.
+
 Vous souhaitez créer un site web qui aide les propriétaires forestiers à évaluer l’efficacité économique de l’utilisation de leurs parcelles. Voici comment l’interface peut être structurée pour répondre à vos object
 ________________________________________
 Objectifs principaux
